@@ -1,0 +1,4 @@
+project_id = "wiomaiuhbekbfsjlemqr"
+
+[functions.submit-registration]
+verify_jwt = true
